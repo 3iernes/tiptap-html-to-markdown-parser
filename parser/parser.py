@@ -66,7 +66,7 @@ def parse_task_list(ul: Tag, depth: int) -> str:
                 else:
                     md += parse_list(nested_ul, depth + 1)
 
-    return md
+    return md + "\n"
 
 
 def parse_list(list_node: Tag, depth: int) -> str:
